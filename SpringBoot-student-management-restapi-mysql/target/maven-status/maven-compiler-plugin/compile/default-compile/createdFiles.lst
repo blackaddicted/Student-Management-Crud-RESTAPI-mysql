@@ -1,0 +1,6 @@
+model\StudentModel.class
+repository\StudentRepository.class
+service\StudentService.class
+SpringBoot_Student\SpringBoot_student_management_restapi_mysql\App.class
+service\StudentServiceImpl.class
+controller\StudentController.class
